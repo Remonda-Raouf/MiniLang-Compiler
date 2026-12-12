@@ -1,0 +1,86 @@
+
+let f = 2.5;
+print f + 1.5;
+
+let power = 2 ** 3;
+print power;
+
+let remainder = 10 % 3;
+print remainder;
+
+let x = 5;
+x += 2;
+x *= 2;
+print x;
+
+let flag = true;
+let chosen = flag ? 100 : 200;
+print chosen;
+
+for (let i = 0; i < 5; i += 1) {
+    if (i == 2) {
+        continue;
+    }
+    if (i == 4) {
+        break;
+    }
+    print i;
+}
+
+let j = 0;
+while (j < 5) {
+    j += 1;
+    if (j == 2) {
+        continue;
+    }
+    if (j == 4) {
+        break;
+    }
+    print j;
+}
+
+let k = 0;
+do {
+    k += 1;
+    if (k == 2) {
+        continue;
+    }
+    if (k == 4) {
+        break;
+    }
+    print k;
+} while (k < 5);
+
+for (let a = 0; a < 3; a += 1) {
+    for (let b = 0; b < 3; b += 1) {
+        if (b == 1) {
+            break;
+        }
+        print a * 10 + b;
+    }
+}
+
+for (let c = 0; c < 3; c += 1) {
+    if (c == 1) {
+        continue;
+    }
+    for (let d = 0; d < 2; d += 1) {
+        print c * 10 + d;
+    }
+}
+
+let m = 0;
+for (; m < 3;) {
+    print m;
+    m += 1;
+}
+
+let n = 0;
+for (;;) {
+    if (n == 3) {
+        
+        break;
+    }
+    print n;
+    n += 1;
+}
